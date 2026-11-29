@@ -1,0 +1,41 @@
+{
+  "status": "finding",
+  "table": "explicit_dn",
+  "declared_nodes": [
+    "dn0001"
+  ],
+  "nodes": [
+    {
+      "name": "dn0001",
+      "declared": true,
+      "status": "ok",
+      "row_count": 3,
+      "rows_status": "complete"
+    },
+    {
+      "name": "dn0002",
+      "declared": false,
+      "status": "ok",
+      "row_count": 3,
+      "rows_status": "complete"
+    }
+  ],
+  "placement": {
+    "status": "finding",
+    "outside_declared": [
+      "dn0002"
+    ],
+    "missing_declared": [],
+    "unknown_nodes": []
+  },
+  "content": {
+    "status": "match",
+    "compared_nodes": [
+      "dn0001",
+      "dn0002"
+    ],
+    "different_nodes": [],
+    "insufficient_nodes": [],
+    "reference_node": "dn0001"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "status": "finding",
+  "table": "group_replica",
+  "declared_nodes": [
+    "dn0001",
+    "dn0002"
+  ],
+  "nodes": [
+    {
+      "name": "dn0001",
+      "declared": true,
+      "status": "ok",
+      "row_count": 2,
+      "rows_status": "complete"
+    },
+    {
+      "name": "dn0002",
+      "declared": true,
+      "status": "ok",
+      "row_count": 2,
+      "rows_status": "complete"
+    }
+  ],
+  "placement": {
+    "status": "ok",
+    "outside_declared": [],
+    "missing_declared": [],
+    "unknown_nodes": []
+  },
+  "content": {
+    "status": "different",
+    "compared_nodes": [
+      "dn0001",
+      "dn0002"
+    ],
+    "different_nodes": [
+      "dn0002"
+    ],
+    "insufficient_nodes": [],
+    "reference_node": "dn0001"
+  }
+}
